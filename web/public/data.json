@@ -7018,6 +7018,14 @@
           "name": "김주원",
           "position": "부회장",
           "regType": "비등기임원",
+          "holdCnt": 33761669,
+          "changeCnt": 7400000,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "김주원",
+          "position": "부회장",
+          "regType": "비등기임원",
           "holdCnt": 26361669,
           "changeCnt": 6500000,
           "date": "2026-09-29"
@@ -9109,6 +9117,30 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "DB손해보험",
+          "position": "최대주주",
+          "regType": "-",
+          "holdCnt": 13017698,
+          "changeCnt": 246062,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "김성수",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 15000,
+          "changeCnt": 1000,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "허성준",
+          "position": "상무보",
+          "regType": "비등기임원",
+          "holdCnt": 15000,
+          "changeCnt": 5000,
+          "date": "2026-12-23"
+        },
         {
           "name": "DB손해보험",
           "position": "최대주주",
@@ -18507,6 +18539,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 46344248,
+          "changeCnt": 61740,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -34047,6 +34087,14 @@
           "name": "진양곤",
           "position": "이사",
           "regType": "등기임원",
+          "holdCnt": 6920579,
+          "changeCnt": 37086,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "진양곤",
+          "position": "이사",
+          "regType": "등기임원",
           "holdCnt": 6883493,
           "changeCnt": 527472,
           "date": "2026-09-18"
@@ -37744,6 +37792,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "정의송",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 788,
+          "changeCnt": 14,
+          "date": "2026-12-24"
+        },
+        {
           "name": "이종원",
           "position": "대표이사",
           "regType": "등기임원",
@@ -39627,6 +39683,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "구자은",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 2362650,
+          "changeCnt": 2236,
+          "date": "2026-12-21"
+        },
         {
           "name": "구자은",
           "position": "-",
@@ -52262,6 +52326,14 @@
           "name": "케이에스에스해운우리사주조합",
           "position": "-",
           "regType": "-",
+          "holdCnt": 2948341,
+          "changeCnt": 2154,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "케이에스에스해운우리사주조합",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 2946187,
           "changeCnt": 4259,
           "date": "2026-12-10"
@@ -61112,6 +61184,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "유준석",
+          "position": "상무\n(Vice President)",
+          "regType": "비등기임원",
+          "holdCnt": 451,
+          "changeCnt": 117,
+          "date": "2026-12-21"
+        },
+        {
           "name": "김성희",
           "position": "전무\n(Executive Vice President)",
           "regType": "비등기임원",
@@ -62648,6 +62728,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "국민연금공단",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 9722763,
+          "changeCnt": 9722763,
+          "date": "2026-12-22"
+        },
         {
           "name": "윤창병",
           "position": "전무",
@@ -78952,6 +79040,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "구혁서",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 1000,
+          "changeCnt": 1000,
+          "date": "2026-12-23"
+        },
+        {
           "name": "국민연금공단",
           "position": "-",
           "regType": "-",
@@ -80677,6 +80773,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "최동호",
+          "position": "대표이사 회장",
+          "regType": "등기임원",
+          "holdCnt": 6478671,
+          "changeCnt": 12993,
+          "date": "2026-12-23"
+        },
         {
           "name": "최동호",
           "position": "대표이사 회장",
@@ -86716,6 +86820,14 @@
           "name": "농협금융지주",
           "position": "-",
           "regType": "-",
+          "holdCnt": 237102335,
+          "changeCnt": 570000,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "농협금융지주",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 236532335,
           "changeCnt": 322261,
           "date": "2026-12-14"
@@ -91928,6 +92040,30 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "변상칠",
+          "position": "임원(담당)",
+          "regType": "비등기임원",
+          "holdCnt": 126,
+          "changeCnt": 126,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "김성태",
+          "position": "임원(실장)",
+          "regType": "비등기임원",
+          "holdCnt": 205,
+          "changeCnt": 205,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "천현진",
+          "position": "임원(실장)",
+          "regType": "비등기임원",
+          "holdCnt": 614,
+          "changeCnt": 614,
+          "date": "2026-12-22"
+        },
         {
           "name": "김준기",
           "position": "독립이사",
@@ -101555,6 +101691,14 @@
           "name": "윤병석",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 14604,
+          "changeCnt": -512,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "윤병석",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 15116,
           "changeCnt": -7800,
           "date": "2026-12-14"
@@ -103863,6 +104007,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 64383283,
+          "changeCnt": 259050,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -118503,6 +118655,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "신경인",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 3000,
+          "changeCnt": 3000,
+          "date": "2026-12-23"
+        },
+        {
           "name": "SNT홀딩스",
           "position": "-",
           "regType": "-",
@@ -122157,6 +122317,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "금강레저산업",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 2258607,
+          "changeCnt": 10397,
+          "date": "2026-12-24"
+        },
         {
           "name": "금강레저산업",
           "position": "-",
@@ -137106,6 +137274,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "홍영철",
+          "position": "회장",
+          "regType": "비등기임원",
+          "holdCnt": 2602585,
+          "changeCnt": -972000,
+          "date": "2026-12-21"
+        },
+        {
           "name": "키스트론",
           "position": "-",
           "regType": "-",
@@ -143985,6 +144161,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "고기영",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 119253,
+          "changeCnt": 5,
+          "date": "2026-12-24"
+        },
         {
           "name": "고기영",
           "position": "대표이사",
@@ -160269,6 +160453,78 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김중수",
+          "position": "전무",
+          "regType": "비등기임원",
+          "holdCnt": 11295,
+          "changeCnt": 2291,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "최성원",
+          "position": "전무",
+          "regType": "비등기임원",
+          "holdCnt": 5507,
+          "changeCnt": 2351,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "노형주",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 5774,
+          "changeCnt": 1151,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "박소영",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1199,
+          "changeCnt": 1199,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "이민재",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1807,
+          "changeCnt": 527,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "이상수",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 2162,
+          "changeCnt": 719,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "허용준",
+          "position": "사장",
+          "regType": "등기임원",
+          "holdCnt": 1460545,
+          "changeCnt": 18618,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "허일섭",
+          "position": "회장",
+          "regType": "등기임원",
+          "holdCnt": 5786126,
+          "changeCnt": 8349,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "허진성",
+          "position": "전무",
+          "regType": "비등기임원",
+          "holdCnt": 409159,
+          "changeCnt": 2159,
+          "date": "2026-12-24"
+        },
         {
           "name": "허용준",
           "position": "사장",
@@ -177849,6 +178105,14 @@
           "name": "현대지에프홀딩스",
           "position": "-",
           "regType": "-",
+          "holdCnt": 25359268,
+          "changeCnt": 173500,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "현대지에프홀딩스",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 25185768,
           "changeCnt": 216500,
           "date": "2026-12-14"
@@ -186835,6 +187099,62 @@
       ],
       "insiderTrades": [
         {
+          "name": "서영주",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 4423,
+          "changeCnt": 4423,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "김숙교",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 2507,
+          "changeCnt": 2507,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "박준하",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1000,
+          "changeCnt": 1000,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "강두석",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 268,
+          "changeCnt": 268,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "조성배",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 5094,
+          "changeCnt": 5094,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "장현경",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 735,
+          "changeCnt": 735,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "차재영",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 3200,
+          "changeCnt": 3200,
+          "date": "2026-12-24"
+        },
+        {
           "name": "유종석",
           "position": "부사장",
           "regType": "등기임원",
@@ -188559,6 +188879,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "신현균",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 0,
+          "changeCnt": -4695600,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "신윤황",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 16998200,
+          "changeCnt": 4695600,
+          "date": "2026-12-21"
+        },
         {
           "name": "신윤황",
           "position": "대표이사",
@@ -195509,6 +195845,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김형곤",
+          "position": "회장",
+          "regType": "비등기임원",
+          "holdCnt": 9344969,
+          "changeCnt": 9245,
+          "date": "2026-12-21"
+        },
         {
           "name": "박성준",
           "position": "상무",
@@ -212293,6 +212637,14 @@
           "name": "정재열",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 74291,
+          "changeCnt": -38826,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "정재열",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 113117,
           "changeCnt": -40000,
           "date": "2026-12-10"
@@ -214725,6 +215077,22 @@
           "name": "미래에셋자산운용",
           "position": "-",
           "regType": "-",
+          "holdCnt": 12544507,
+          "changeCnt": 174,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "코람코주택도시기금위탁관리부동산투자회사",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 10253334,
+          "changeCnt": 60540,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 12544333,
           "changeCnt": -2942,
           "date": "2026-12-17"
@@ -217026,6 +217394,22 @@
           "name": "정해영",
           "position": "사내이사",
           "regType": "등기임원",
+          "holdCnt": 1701,
+          "changeCnt": 393,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "주봉환",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 5000,
+          "changeCnt": 3000,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "정해영",
+          "position": "사내이사",
+          "regType": "등기임원",
           "holdCnt": 1308,
           "changeCnt": 1308,
           "date": "2026-04-27"
@@ -217584,6 +217968,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김한준",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 10084762,
+          "changeCnt": -239203,
+          "date": "2026-12-24"
+        },
         {
           "name": "김한준",
           "position": "대표이사",
@@ -218684,6 +219076,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 45659829,
+          "changeCnt": 133964,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -236567,6 +236967,14 @@
           "name": "미래에셋자산운용",
           "position": "-",
           "regType": "-",
+          "holdCnt": 11448272,
+          "changeCnt": 90073,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 11358199,
           "changeCnt": 168169,
           "date": "2026-12-17"
@@ -244822,6 +245230,22 @@
       ],
       "insiderTrades": [
         {
+          "name": "김정돈",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 845517,
+          "changeCnt": -2186,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "미원상사우리사주",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 614666,
+          "changeCnt": 7016,
+          "date": "2026-12-21"
+        },
+        {
           "name": "미원상사우리사주",
           "position": "-",
           "regType": "-",
@@ -247304,6 +247728,30 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미성통상",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 6811109,
+          "changeCnt": -14808,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "미원화학우리사주조합",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 2432328,
+          "changeCnt": 90447,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "미성통상",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 6825917,
+          "changeCnt": -4003,
+          "date": "2026-12-21"
+        },
         {
           "name": "김정돈",
           "position": "-",
@@ -255416,7 +255864,7 @@
       "last_updated": "2026-09-01T13:39:21.160033",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSPI",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "장세훈",
@@ -264173,6 +264621,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 16705011,
+          "changeCnt": 127437,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -311337,6 +311793,14 @@
           "name": "스페코",
           "position": "-",
           "regType": "-",
+          "holdCnt": 15310056,
+          "changeCnt": 51994,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "스페코",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 15258062,
           "changeCnt": 85001,
           "date": "2026-12-15"
@@ -348348,6 +348812,14 @@
           "name": "미래에셋자산운용",
           "position": "-",
           "regType": "-",
+          "holdCnt": 9494791,
+          "changeCnt": 73242,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 9421549,
           "changeCnt": 66020,
           "date": "2026-12-17"
@@ -349104,6 +349576,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 26213379,
+          "changeCnt": 84066,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -352051,6 +352531,46 @@
       ],
       "insiderTrades": [
         {
+          "name": "노스엔드",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 0,
+          "changeCnt": -400011,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "인벨로스",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 0,
+          "changeCnt": -961974,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "피어벨류",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 0,
+          "changeCnt": -1054937,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "아이큐파트너스",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 0,
+          "changeCnt": -1113876,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "케이엑스에셋",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 5722262,
+          "changeCnt": 3530798,
+          "date": "2026-12-22"
+        },
+        {
           "name": "피어벨류",
           "position": "-",
           "regType": "-",
@@ -352930,6 +353450,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "씨엔씨기술",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 1219800,
+          "changeCnt": 1650,
+          "date": "2026-12-22"
+        },
         {
           "name": "김대영",
           "position": "대표이사",
@@ -360494,6 +361022,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "대한항공",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 8460000,
+          "changeCnt": 8460000,
+          "date": "2026-12-24"
+        },
+        {
           "name": "윤찬의",
           "position": "상무",
           "regType": "비등기임원",
@@ -362691,6 +363227,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "가네마쯔코퍼레이션",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 0,
+          "changeCnt": -5431250,
+          "date": "2026-12-24"
+        },
+        {
           "name": "동국씨엠",
           "position": "-",
           "regType": "-",
@@ -363243,6 +363787,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "아진카인텍",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 7886347,
+          "changeCnt": 283999,
+          "date": "2026-12-21"
+        },
         {
           "name": "우신산업",
           "position": "-",
@@ -369650,6 +370202,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "대한항공",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 95138015,
+          "changeCnt": 95138015,
+          "date": "2026-12-24"
+        },
+        {
           "name": "아시아나항공",
           "position": "-",
           "regType": "-",
@@ -374085,6 +374645,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이종철",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 21408,
+          "changeCnt": -2800,
+          "date": "2026-12-24"
+        },
         {
           "name": "이규봉",
           "position": "부사장",
@@ -378671,6 +379239,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "민동욱",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 4903000,
+          "changeCnt": 11000,
+          "date": "2026-12-21"
+        },
         {
           "name": "김지용",
           "position": "이사",
@@ -387425,6 +388001,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "정준영",
+          "position": "전무",
+          "regType": "등기임원",
+          "holdCnt": 446699,
+          "changeCnt": 2000,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "정준섭",
+          "position": "이사",
+          "regType": "등기임원",
+          "holdCnt": 445993,
+          "changeCnt": 2100,
+          "date": "2026-12-21"
+        },
         {
           "name": "정준섭",
           "position": "이사",
@@ -396279,6 +396871,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "유안타씨큐리티즈아시아파이낸셜서비시스프라이빗리미티드",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 118485411,
+          "changeCnt": 7500,
+          "date": "2026-12-23"
+        },
         {
           "name": "유안타씨큐리티즈아시아파이낸셜서비시스프라이빗리미티드",
           "position": "-",
@@ -408727,6 +409327,14 @@
           "name": "미래에셋자산운용",
           "position": "-",
           "regType": "-",
+          "holdCnt": 10366023,
+          "changeCnt": 45833,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 10320190,
           "changeCnt": 17260,
           "date": "2026-12-17"
@@ -410877,6 +411485,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "프리비에스1호조합",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 1160000,
+          "changeCnt": 1160000,
+          "date": "2026-12-21"
+        },
         {
           "name": "KS인더스트리",
           "position": "-",
@@ -413149,6 +413765,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "조노제",
+          "position": "상무이사",
+          "regType": "비등기임원",
+          "holdCnt": 669,
+          "changeCnt": 539,
+          "date": "2026-12-22"
+        },
+        {
           "name": "박정남",
           "position": "상무이사",
           "regType": "비등기임원",
@@ -413618,6 +414242,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "조노제",
+          "position": "상무이사",
+          "regType": "비등기임원",
+          "holdCnt": 895,
+          "changeCnt": 895,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "이진희",
+          "position": "상무이사",
+          "regType": "비등기임원",
+          "holdCnt": 8000,
+          "changeCnt": 8000,
+          "date": "2026-12-22"
+        },
         {
           "name": "최규환",
           "position": "사내이사",
@@ -440620,7 +441260,7 @@
       "last_updated": "2026-09-01T13:39:21.193071",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSPI",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "홍준화",
@@ -444036,7 +444676,7 @@
       "last_updated": "2026-09-01T13:39:21.193867",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSPI",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "서길석",
@@ -445531,6 +446171,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 27897212,
+          "changeCnt": -31414,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -447778,6 +448426,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "신영증권",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 18679769,
+          "changeCnt": 27877,
+          "date": "2026-12-24"
+        },
         {
           "name": "신영증권",
           "position": "-",
@@ -472214,6 +472870,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "포스코",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 34120000,
+          "changeCnt": 30708000,
+          "date": "2026-12-24"
+        },
+        {
           "name": "조명래",
           "position": "임원(실장)",
           "regType": "비등기임원",
@@ -472686,6 +473350,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "최영재",
+          "position": "실장",
+          "regType": "비등기임원",
+          "holdCnt": 144,
+          "changeCnt": 144,
+          "date": "2026-12-23"
+        },
+        {
           "name": "POSCO홀딩스",
           "position": "-",
           "regType": "-",
@@ -473157,6 +473829,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "박정엽",
+          "position": "실장",
+          "regType": "비등기임원",
+          "holdCnt": 2365,
+          "changeCnt": 55,
+          "date": "2026-12-24"
+        },
         {
           "name": "정한석",
           "position": "실장",
@@ -477047,6 +477727,14 @@
           "name": "김재욱",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 866807,
+          "changeCnt": 34041,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "김재욱",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 832766,
           "changeCnt": 3241,
           "date": "2026-12-10"
@@ -477779,6 +478467,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "강재신",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1500,
+          "changeCnt": 300,
+          "date": "2026-12-21"
+        },
         {
           "name": "원숙연",
           "position": "사외이사",
@@ -487453,6 +488149,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "문주현",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 15734233,
+          "changeCnt": -3000000,
+          "date": "2026-12-24"
+        },
+        {
           "name": "김규철",
           "position": "부회장(대표이사)",
           "regType": "등기임원",
@@ -489735,6 +490439,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "한국제강",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 6216733,
+          "changeCnt": 226182,
+          "date": "2026-12-24"
+        },
         {
           "name": "한국제강",
           "position": "-",
@@ -494784,6 +495496,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김종출",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 300,
+          "changeCnt": 100,
+          "date": "2026-12-24"
+        },
         {
           "name": "조진수",
           "position": "독립이사",
@@ -512122,6 +512842,14 @@
           "name": "박지훈",
           "position": "부사장",
           "regType": "등기임원",
+          "holdCnt": 17200,
+          "changeCnt": 2200,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "박지훈",
+          "position": "부사장",
+          "regType": "등기임원",
           "holdCnt": 15000,
           "changeCnt": 3600,
           "date": "2026-12-02"
@@ -515065,7 +515793,7 @@
       "last_updated": "2026-09-01T13:39:21.209538",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSPI",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "이동우",
@@ -518619,6 +519347,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "미래에셋자산운용",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 47667529,
+          "changeCnt": 51160,
+          "date": "2026-12-24"
+        },
         {
           "name": "미래에셋자산운용",
           "position": "-",
@@ -532312,6 +533048,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "국민연금공단",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 8398348,
+          "changeCnt": 8398348,
+          "date": "2026-12-22"
+        },
+        {
           "name": "윤우석",
           "position": "담당",
           "regType": "비등기임원",
@@ -534465,6 +535209,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "임주혁",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 5010,
+          "changeCnt": 1865,
+          "date": "2026-12-22"
+        },
         {
           "name": "추성식",
           "position": "상무",
@@ -539689,6 +540441,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "최현만",
+          "position": "독립이사",
+          "regType": "등기임원",
+          "holdCnt": 1200,
+          "changeCnt": -300,
+          "date": "2026-12-23"
+        },
         {
           "name": "이규병",
           "position": "상무",
@@ -553013,6 +553773,38 @@
       ],
       "insiderTrades": [
         {
+          "name": "안지훈",
+          "position": "책임매니저",
+          "regType": "비등기임원",
+          "holdCnt": 5010,
+          "changeCnt": 500,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "이충연",
+          "position": "책임매니저",
+          "regType": "비등기임원",
+          "holdCnt": 500,
+          "changeCnt": 500,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "홍사환",
+          "position": "책임매니저",
+          "regType": "비등기임원",
+          "holdCnt": 500,
+          "changeCnt": 500,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "김재정",
+          "position": "전문상무",
+          "regType": "비등기임원",
+          "holdCnt": 0,
+          "changeCnt": 0,
+          "date": "2026-12-24"
+        },
+        {
           "name": "이후술",
           "position": "전문상무",
           "regType": "비등기임원",
@@ -562981,6 +563773,22 @@
           "name": "권형석",
           "position": "총괄사장",
           "regType": "등기임원",
+          "holdCnt": 624450,
+          "changeCnt": 284541,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "권영열",
+          "position": "명예회장",
+          "regType": "등기임원",
+          "holdCnt": 110000,
+          "changeCnt": -284541,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "권형석",
+          "position": "총괄사장",
+          "regType": "등기임원",
           "holdCnt": 339909,
           "changeCnt": 120000,
           "date": "2025-05-28"
@@ -563763,6 +564571,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김경진",
+          "position": "부사장",
+          "regType": "등기임원",
+          "holdCnt": 372305,
+          "changeCnt": 372305,
+          "date": "2026-12-22"
+        },
         {
           "name": "김종현",
           "position": "대표이사",
@@ -590957,6 +591773,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "HLB",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 5650360,
+          "changeCnt": 269064,
+          "date": "2026-12-22"
+        },
+        {
           "name": "진양곤",
           "position": "사내이사",
           "regType": "등기임원",
@@ -593152,6 +593976,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "박준영",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 20000,
+          "changeCnt": 10000,
+          "date": "2026-12-22"
+        },
         {
           "name": "진양곤",
           "position": "사내이사",
@@ -597623,6 +598455,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "부삼열",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 355232,
+          "changeCnt": 5200,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "부태웅",
+          "position": "회장",
+          "regType": "비등기임원",
+          "holdCnt": 2085622,
+          "changeCnt": 8244,
+          "date": "2026-12-21"
+        },
         {
           "name": "부태웅",
           "position": "회장",
@@ -603899,6 +604747,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "프라임라이트 투자조합1호",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 7299270,
+          "changeCnt": 7299270,
+          "date": "2026-12-22"
+        },
+        {
           "name": "이메디슨",
           "position": "-",
           "regType": "-",
@@ -604423,6 +605279,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "정기호",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 1832696,
+          "changeCnt": -10000,
+          "date": "2026-12-23"
+        },
         {
           "name": "정기호",
           "position": "-",
@@ -612111,6 +612975,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김우택",
+          "position": "회장",
+          "regType": "등기임원",
+          "holdCnt": 10709904,
+          "changeCnt": 379101,
+          "date": "2026-12-23"
+        },
         {
           "name": "김우택",
           "position": "회장",
@@ -640356,7 +641228,7 @@
       "last_updated": "2026-09-01T13:39:21.235662",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "김상도",
@@ -646947,6 +647819,14 @@
           "name": "그린케미칼",
           "position": "-",
           "regType": "-",
+          "holdCnt": 3023147,
+          "changeCnt": 87871,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "그린케미칼",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 2935276,
           "changeCnt": 335276,
           "date": "2026-07-31"
@@ -648823,6 +649703,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "한상호",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 4032096,
+          "changeCnt": 1000,
+          "date": "2026-12-21"
+        },
         {
           "name": "한상호",
           "position": "대표이사",
@@ -653691,6 +654579,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "박성규",
+          "position": "사장",
+          "regType": "등기임원",
+          "holdCnt": 5500,
+          "changeCnt": 2027,
+          "date": "2026-12-21"
+        },
         {
           "name": "홍동기",
           "position": "감사",
@@ -659368,6 +660264,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "서충석",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 89371,
+          "changeCnt": 89371,
+          "date": "2026-12-21"
+        },
         {
           "name": "정태우",
           "position": "상무",
@@ -671011,6 +671915,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "APS",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 92861,
+          "changeCnt": -728458,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AP시스템",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 1706458,
+          "changeCnt": 1706458,
+          "date": "2026-12-23"
+        },
         {
           "name": "박태훈",
           "position": "대표이사",
@@ -692774,6 +693694,14 @@
           "name": "인실리코",
           "position": "-",
           "regType": "-",
+          "holdCnt": 1513680,
+          "changeCnt": 9040,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "인실리코",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 1504640,
           "changeCnt": 13658,
           "date": "2026-06-04"
@@ -703823,6 +704751,14 @@
           "name": "박영준",
           "position": "대표이사(CEO)",
           "regType": "등기임원",
+          "holdCnt": 3324094,
+          "changeCnt": 3500,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "박영준",
+          "position": "대표이사(CEO)",
+          "regType": "등기임원",
           "holdCnt": 3320594,
           "changeCnt": 2000,
           "date": "2026-12-01"
@@ -706026,6 +706962,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "조철한",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 34592690,
+          "changeCnt": -340000,
+          "date": "2026-12-22"
+        },
         {
           "name": "신덕균",
           "position": "상무",
@@ -712308,6 +713252,14 @@
           "name": "심기봉",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 4371730,
+          "changeCnt": 1856,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "심기봉",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 4369874,
           "changeCnt": 24163,
           "date": "2026-11-27"
@@ -715462,6 +716414,14 @@
           "date": "2025-08-19"
         },
         {
+          "name": "DK센텔리안",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 12633000,
+          "changeCnt": 6316500,
+          "date": "2025-08-19"
+        },
+        {
           "name": "김영선",
           "position": "상무",
           "regType": "비등기임원",
@@ -715603,6 +716563,14 @@
           "regType": "비등기임원",
           "holdCnt": 3760,
           "changeCnt": 3760,
+          "date": "2025-02-21"
+        },
+        {
+          "name": "DK센텔리안",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 6316500,
+          "changeCnt": 6316500,
           "date": "2025-02-21"
         }
       ],
@@ -722332,6 +723300,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "아침해",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 10960767,
+          "changeCnt": 3366,
+          "date": "2026-12-23"
+        },
+        {
           "name": "손동준",
           "position": "공동대표이사",
           "regType": "등기임원",
@@ -724499,6 +725475,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "더블유에프제1차",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 5763531,
+          "changeCnt": 5763531,
+          "date": "2026-12-24"
+        },
         {
           "name": "승명호",
           "position": "회장",
@@ -734513,7 +735497,7 @@
       "last_updated": "2026-09-01T13:39:21.260011",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "이상화",
@@ -745236,6 +746220,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "윤원석",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 53310,
+          "changeCnt": -20187,
+          "date": "2026-12-24"
+        },
         {
           "name": "박현우",
           "position": "상무",
@@ -761620,6 +762612,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "신은숙",
+          "position": "사내이사",
+          "regType": "등기임원",
+          "holdCnt": 693068,
+          "changeCnt": 10471,
+          "date": "2026-12-21"
+        },
+        {
           "name": "명현식",
           "position": "사내이사",
           "regType": "등기임원",
@@ -762968,6 +763968,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이지윤",
+          "position": "상무이사",
+          "regType": "비등기임원",
+          "holdCnt": 22010,
+          "changeCnt": -17748,
+          "date": "2026-12-24"
+        },
         {
           "name": "전성훈",
           "position": "이사",
@@ -780271,7 +781279,7 @@
       "last_updated": "2026-09-01T13:39:21.272622",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "정태형",
@@ -781322,6 +782330,14 @@
       "insiderTrades": [
         {
           "name": "화우디앤씨",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 2183090,
+          "changeCnt": 2183090,
+          "date": "2026-12-11"
+        },
+        {
+          "name": "우리나라그룹",
           "position": "-",
           "regType": "-",
           "holdCnt": 2183090,
@@ -803441,6 +804457,14 @@
           "name": "신재명",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 2564912,
+          "changeCnt": 11000,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "신재명",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 2553912,
           "changeCnt": 2500,
           "date": "2026-12-14"
@@ -809282,6 +810306,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이동건",
+          "position": "회장",
+          "regType": "등기임원",
+          "holdCnt": 1548952,
+          "changeCnt": 50000,
+          "date": "2026-12-21"
+        },
         {
           "name": "이동건",
           "position": "회장",
@@ -819718,6 +820750,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "홍영기",
+          "position": "부사장",
+          "regType": "등기임원",
+          "holdCnt": 1344000,
+          "changeCnt": 5055,
+          "date": "2026-12-22"
+        },
+        {
           "name": "장태억",
           "position": "부사장",
           "regType": "비등기임원",
@@ -822032,6 +823072,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "정광호",
+          "position": "사내이사",
+          "regType": "등기임원",
+          "holdCnt": 58962,
+          "changeCnt": 58962,
+          "date": "2026-12-23"
+        },
         {
           "name": "박영철",
           "position": "대표이사",
@@ -832700,6 +833748,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "송근호",
+          "position": "연구위원",
+          "regType": "비등기임원",
+          "holdCnt": 4780,
+          "changeCnt": 4500,
+          "date": "2026-12-22"
+        },
         {
           "name": "이지행",
           "position": "상무이사",
@@ -858441,6 +859497,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "글래머러스인터내셔널인베스트먼트리미티드",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 7638448,
+          "changeCnt": 7638448,
+          "date": "2026-12-22"
+        },
+        {
           "name": "박승진",
           "position": "사외이사",
           "regType": "등기임원",
@@ -858797,6 +859861,30 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "최승호",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 3000,
+          "changeCnt": 3000,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "정홍식",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 3000,
+          "changeCnt": 3000,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "이세용",
+          "position": "전무",
+          "regType": "비등기임원",
+          "holdCnt": 2612,
+          "changeCnt": 2612,
+          "date": "2026-12-23"
+        },
         {
           "name": "신봉환",
           "position": "대표이사",
@@ -866222,6 +867310,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "신경희",
+          "position": "연구이사",
+          "regType": "비등기임원",
+          "holdCnt": 710,
+          "changeCnt": 710,
+          "date": "2026-12-22"
+        },
         {
           "name": "유정준",
           "position": "연구이사",
@@ -885125,6 +886221,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "전유진",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 231,
+          "changeCnt": 231,
+          "date": "2026-12-22"
+        },
+        {
           "name": "최덕규",
           "position": "전무",
           "regType": "비등기임원",
@@ -893126,7 +894230,7 @@
       "last_updated": "2026-09-01T13:39:21.300913",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "유영학",
@@ -907546,6 +908650,14 @@
           "name": "박웅기",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 5781900,
+          "changeCnt": 20000,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "박웅기",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 5761900,
           "changeCnt": 20000,
           "date": "2026-12-08"
@@ -910721,7 +911833,7 @@
       "last_updated": "2026-09-01T13:39:21.305208",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "김용국",
@@ -911874,6 +912986,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "홍석윤",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 218724,
+          "changeCnt": -12300,
+          "date": "2026-12-24"
+        },
         {
           "name": "홍성소",
           "position": "회장",
@@ -913291,7 +914411,7 @@
       "last_updated": "2026-09-01T13:39:21.305897",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "이동호",
@@ -913540,7 +914660,7 @@
       "last_updated": "2026-09-01T13:39:21.306009",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "배성환",
@@ -937851,6 +938971,22 @@
       ],
       "insiderTrades": [
         {
+          "name": "오장석",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 411630,
+          "changeCnt": 78014,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "오성석",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 411630,
+          "changeCnt": 78014,
+          "date": "2026-12-22"
+        },
+        {
           "name": "삼오제약",
           "position": "-",
           "regType": "-",
@@ -945686,6 +946822,14 @@
           "name": "아이디스홀딩스",
           "position": "-",
           "regType": "-",
+          "holdCnt": 6273045,
+          "changeCnt": 4475,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "아이디스홀딩스",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 6268570,
           "changeCnt": 7665,
           "date": "2026-11-10"
@@ -951592,6 +952736,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "신원석",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 3950,
+          "changeCnt": -5500,
+          "date": "2026-12-24"
+        },
         {
           "name": "신병철",
           "position": "독립이사",
@@ -957651,6 +958803,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "한국비엠아이",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 13380225,
+          "changeCnt": 3367004,
+          "date": "2026-12-23"
+        },
+        {
           "name": "우구",
           "position": "이사",
           "regType": "등기임원",
@@ -962218,6 +963378,30 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이성국",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 98850,
+          "changeCnt": 1000,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "석동한",
+          "position": "전무",
+          "regType": "등기임원",
+          "holdCnt": 26000,
+          "changeCnt": 1000,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "이병철",
+          "position": "전무",
+          "regType": "비등기임원",
+          "holdCnt": 100,
+          "changeCnt": 100,
+          "date": "2026-12-21"
+        },
         {
           "name": "주태한",
           "position": "기타비상무이사",
@@ -972087,7 +973271,7 @@
       "last_updated": "2026-09-01T13:39:21.321248",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "반재용",
@@ -1001353,7 +1002537,7 @@
       "last_updated": "2026-09-01T13:39:21.327983",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "최상우",
@@ -1001624,7 +1002808,7 @@
       "last_updated": "2026-09-01T13:39:21.328087",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "이재혁",
@@ -1002558,6 +1003742,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "최각규",
+          "position": "이사",
+          "regType": "등기임원",
+          "holdCnt": 2896,
+          "changeCnt": 1876,
+          "date": "2026-12-24"
+        },
         {
           "name": "이대원",
           "position": "사내이사 (부사장)",
@@ -1017602,6 +1018794,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "한국첨단솔루션",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 373059,
+          "changeCnt": -626941,
+          "date": "2026-12-24"
+        },
+        {
           "name": "청보",
           "position": "-",
           "regType": "-",
@@ -1020441,6 +1021641,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이상규",
+          "position": "사장",
+          "regType": "등기임원",
+          "holdCnt": 7000,
+          "changeCnt": 589,
+          "date": "2026-12-21"
+        },
         {
           "name": "배의호",
           "position": "부회장",
@@ -1030786,7 +1031994,7 @@
       "last_updated": "2026-09-01T13:39:21.334467",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "조경숙",
@@ -1036777,6 +1037985,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "전상경",
+          "position": "감사",
+          "regType": "등기임원",
+          "holdCnt": 1198,
+          "changeCnt": 500,
+          "date": "2026-12-24"
+        },
         {
           "name": "전민석",
           "position": "대표이사",
@@ -1064601,6 +1065817,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "김진영",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 4660,
+          "changeCnt": 1180,
+          "date": "2026-12-24"
+        },
+        {
           "name": "권영범",
           "position": "대표이사",
           "regType": "등기임원",
@@ -1076334,6 +1077558,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "신동준",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 1500,
+          "changeCnt": 1500,
+          "date": "2026-12-24"
+        },
         {
           "name": "곽영신",
           "position": "부사장",
@@ -1110613,7 +1111845,7 @@
       "last_updated": "2026-09-01T13:39:21.354220",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "이두식",
@@ -1119514,6 +1120746,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "김다산",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 1875729,
+          "changeCnt": 733,
+          "date": "2026-12-21"
+        },
+        {
           "name": "이제동",
           "position": "대표이사",
           "regType": "등기임원",
@@ -1123272,6 +1124512,14 @@
           "name": "KIMYUNGHWAN",
           "position": "-",
           "regType": "-",
+          "holdCnt": 352183,
+          "changeCnt": -35491,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "KIMYUNGHWAN",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 387674,
           "changeCnt": -4349,
           "date": "2026-12-10"
@@ -1125749,6 +1126997,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "안영구",
+          "position": "회장",
+          "regType": "등기임원",
+          "holdCnt": 3378863,
+          "changeCnt": 15000,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "안재범",
+          "position": "대표이사 사장",
+          "regType": "등기임원",
+          "holdCnt": 2019230,
+          "changeCnt": 37380,
+          "date": "2026-12-24"
+        },
         {
           "name": "안영구",
           "position": "회장",
@@ -1134999,7 +1136263,7 @@
       "last_updated": "2026-09-01T13:39:21.359694",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "구태훈",
@@ -1135235,7 +1136499,7 @@
       "last_updated": "2026-09-01T13:39:21.359809",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "박병권",
@@ -1139683,6 +1140947,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "정인용",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 757,
+          "changeCnt": -800,
+          "date": "2026-12-23"
+        },
         {
           "name": "정인용",
           "position": "이사",
@@ -1150212,6 +1151484,14 @@
           "name": "이녹스",
           "position": "-",
           "regType": "-",
+          "holdCnt": 5444075,
+          "changeCnt": 14900,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "이녹스",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 5429175,
           "changeCnt": 21170,
           "date": "2026-11-25"
@@ -1155576,6 +1156856,30 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김세민",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 706328,
+          "changeCnt": -2213,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "이수",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 6201550,
+          "changeCnt": 6201550,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "이수화학",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 15533228,
+          "changeCnt": 2480620,
+          "date": "2026-12-23"
+        },
         {
           "name": "김세민",
           "position": "-",
@@ -1198912,6 +1200216,30 @@
           "name": "장윤정",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 106421,
+          "changeCnt": 4450,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "장윤정",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 101971,
+          "changeCnt": 9010,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "장윤정",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 92961,
+          "changeCnt": 6550,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "장윤정",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 86411,
           "changeCnt": 10641,
           "date": "2026-12-18"
@@ -1209366,6 +1210694,14 @@
           "name": "엔드림",
           "position": "-",
           "regType": "-",
+          "holdCnt": 25291274,
+          "changeCnt": 260130,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "엔드림",
+          "position": "-",
+          "regType": "-",
           "holdCnt": 25031144,
           "changeCnt": 158834,
           "date": "2026-12-14"
@@ -1209784,6 +1211120,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "조이웍스",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 4779491,
+          "changeCnt": 96546,
+          "date": "2026-12-21"
+        },
         {
           "name": "조이웍스",
           "position": "-",
@@ -1211364,6 +1212708,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "윤인중",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 2221000,
+          "changeCnt": -90000,
+          "date": "2026-12-24"
+        },
         {
           "name": "신영학",
           "position": "이사",
@@ -1217422,6 +1218774,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "배영한",
+          "position": "상무",
+          "regType": "등기임원",
+          "holdCnt": 0,
+          "changeCnt": -130023,
+          "date": "2026-12-22"
+        },
+        {
           "name": "이재열",
           "position": "상무",
           "regType": "비등기임원",
@@ -1217590,7 +1218950,7 @@
           "trmendQy": "478,467"
         }
       ],
-      "insiderSignal": "buy"
+      "insiderSignal": "both"
     },
     {
       "id": "01351080",
@@ -1220742,6 +1222102,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "강희철",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 1777408,
+          "changeCnt": 878,
+          "date": "2026-12-23"
+        },
         {
           "name": "강희철",
           "position": "대표이사",
@@ -1231099,6 +1232467,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "이상율",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 4374244,
+          "changeCnt": 0,
+          "date": "2026-12-22"
+        },
+        {
           "name": "우동희",
           "position": "사외이사",
           "regType": "등기임원",
@@ -1234997,6 +1236373,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김승수",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 5543070,
+          "changeCnt": 0,
+          "date": "2026-12-23"
+        },
         {
           "name": "김승수",
           "position": "대표이사",
@@ -1246286,6 +1247670,86 @@
       ],
       "insiderTrades": [
         {
+          "name": "김희철",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 95060,
+          "changeCnt": 80060,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "서정세",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 18200,
+          "changeCnt": 18200,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "양규영",
+          "position": "감사",
+          "regType": "등기임원",
+          "holdCnt": 12650,
+          "changeCnt": 12650,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "구민회",
+          "position": "부사장",
+          "regType": "등기임원",
+          "holdCnt": 50950,
+          "changeCnt": 50950,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "윤주영",
+          "position": "부회장",
+          "regType": "등기임원",
+          "holdCnt": 319935,
+          "changeCnt": 80060,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "정석민",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 18200,
+          "changeCnt": 18200,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "채재곤",
+          "position": "상무이사",
+          "regType": "비등기임원",
+          "holdCnt": 23650,
+          "changeCnt": 23650,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "정한식",
+          "position": "회장",
+          "regType": "등기임원",
+          "holdCnt": 3452654,
+          "changeCnt": 136470,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "곽병관",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 18200,
+          "changeCnt": 18200,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "윤종현",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 18200,
+          "changeCnt": 18200,
+          "date": "2026-12-22"
+        },
+        {
           "name": "윤주영",
           "position": "부회장",
           "regType": "등기임원",
@@ -1248332,6 +1249796,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "BGF에코머티리얼즈",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 7885191,
+          "changeCnt": 173902,
+          "date": "2026-12-21"
+        },
         {
           "name": "BGF에코머티리얼즈",
           "position": "-",
@@ -1260591,7 +1262063,7 @@
       "last_updated": "2026-09-01T13:39:21.390378",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "인귀승",
@@ -1263989,6 +1265461,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "홍현정",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 9500,
+          "changeCnt": 6000,
+          "date": "2026-12-22"
+        },
+        {
           "name": "임호균",
           "position": "부사장",
           "regType": "비등기임원",
@@ -1266997,7 +1268477,7 @@
       "last_updated": "2026-09-01T13:39:21.391953",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "우정민",
@@ -1272939,7 +1274419,7 @@
       "last_updated": "2026-09-01T13:39:21.393591",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "조재형",
@@ -1277175,6 +1278655,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "박래혁",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 1874,
+          "changeCnt": -687,
+          "date": "2026-12-22"
+        },
         {
           "name": "유동철",
           "position": "이사",
@@ -1283126,6 +1284614,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "박영호",
+          "position": "전무",
+          "regType": "비등기임원",
+          "holdCnt": 26700,
+          "changeCnt": -2000,
+          "date": "2026-12-23"
+        },
+        {
           "name": "정홍태",
           "position": "부사장",
           "regType": "등기임원",
@@ -1286458,6 +1287954,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김영화",
+          "position": "회장",
+          "regType": "비등기임원",
+          "holdCnt": 1808533,
+          "changeCnt": 1321,
+          "date": "2026-12-22"
+        },
         {
           "name": "김영화",
           "position": "회장",
@@ -1297464,6 +1298968,14 @@
           "name": "한재동",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 8843419,
+          "changeCnt": -3872081,
+          "date": "2026-12-21"
+        },
+        {
+          "name": "한재동",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 12715500,
           "changeCnt": 75500,
           "date": "2026-03-06"
@@ -1297797,7 +1299309,7 @@
           "trmendQy": "-"
         }
       ],
-      "insiderSignal": "buy"
+      "insiderSignal": "both"
     },
     {
       "id": "00926522",
@@ -1300213,6 +1301725,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "나윤성",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 5013889,
+          "changeCnt": 10000,
+          "date": "2026-12-21"
+        },
         {
           "name": "나윤성",
           "position": "대표이사",
@@ -1319974,6 +1321494,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "정상용",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 71760,
+          "changeCnt": -7000,
+          "date": "2026-12-23"
+        },
+        {
           "name": "조재근",
           "position": "상무",
           "regType": "비등기임원",
@@ -1326624,6 +1328152,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "설진훈",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 0,
+          "changeCnt": -750,
+          "date": "2026-12-23"
+        },
+        {
           "name": "이경헌",
           "position": "부사장",
           "regType": "비등기임원",
@@ -1326960,7 +1328496,7 @@
           "trmendQy": "-"
         }
       ],
-      "insiderSignal": "buy"
+      "insiderSignal": "both"
     },
     {
       "id": "00350020",
@@ -1335688,6 +1337224,30 @@
           "name": "박정인",
           "position": "부사장",
           "regType": "등기임원",
+          "holdCnt": 3248000,
+          "changeCnt": 18000,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "박태오",
+          "position": "CMO",
+          "regType": "등기임원",
+          "holdCnt": 3293106,
+          "changeCnt": 43106,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "김재웅",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 6502209,
+          "changeCnt": 35009,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "박정인",
+          "position": "부사장",
+          "regType": "등기임원",
           "holdCnt": 3230000,
           "changeCnt": 30000,
           "date": "2026-11-27"
@@ -1344121,6 +1345681,14 @@
           "date": "2026-12-11"
         },
         {
+          "name": "우노머티리얼즈",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 1983468,
+          "changeCnt": -431437,
+          "date": "2026-12-11"
+        },
+        {
           "name": "폴라리스우노",
           "position": "-",
           "regType": "-",
@@ -1344134,6 +1345702,14 @@
           "regType": "-",
           "holdCnt": 2137084,
           "changeCnt": -8548338,
+          "date": "2026-05-06"
+        },
+        {
+          "name": "우노머티리얼즈",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 2414905,
+          "changeCnt": -9659622,
           "date": "2026-05-06"
         },
         {
@@ -1346773,6 +1348349,70 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "송경선",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1511,
+          "changeCnt": 1511,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "정용대",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1252,
+          "changeCnt": 1252,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "이기섭",
+          "position": "상무",
+          "regType": "등기임원",
+          "holdCnt": 1665,
+          "changeCnt": 1665,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "최영길",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 27330,
+          "changeCnt": 2330,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "성민겸",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 1954348,
+          "changeCnt": 1906,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "성기준",
+          "position": "부회장",
+          "regType": "등기임원",
+          "holdCnt": 265158,
+          "changeCnt": 3208,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "윤계정",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 1325,
+          "changeCnt": 1325,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "성기상",
+          "position": "회  장",
+          "regType": "등기임원",
+          "holdCnt": 13923,
+          "changeCnt": 3273,
+          "date": "2026-12-23"
+        },
         {
           "name": "최영길",
           "position": "대표이사",
@@ -1352611,6 +1354251,30 @@
       ],
       "insiderTrades": [
         {
+          "name": "이홍원",
+          "position": "상무",
+          "regType": "등기임원",
+          "holdCnt": 190633,
+          "changeCnt": -70500,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "최병산",
+          "position": "이사",
+          "regType": "등기임원",
+          "holdCnt": 1976,
+          "changeCnt": -4500,
+          "date": "2026-12-22"
+        },
+        {
+          "name": "류지영",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 10615,
+          "changeCnt": 3200,
+          "date": "2026-12-22"
+        },
+        {
           "name": "류지영",
           "position": "이사",
           "regType": "비등기임원",
@@ -1355846,6 +1357510,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김진성",
+          "position": "경영임원",
+          "regType": "비등기임원",
+          "holdCnt": 99680,
+          "changeCnt": 538,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "장재웅",
+          "position": "경영임원",
+          "regType": "비등기임원",
+          "holdCnt": 21000,
+          "changeCnt": 20000,
+          "date": "2026-12-24"
+        },
         {
           "name": "김명구",
           "position": "경영임원",
@@ -1370316,6 +1371996,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "문양근",
+          "position": "총괄대표",
+          "regType": "비등기임원",
+          "holdCnt": 4149372,
+          "changeCnt": 55500,
+          "date": "2026-12-24"
+        },
+        {
           "name": "박청희",
           "position": "부사장",
           "regType": "비등기임원",
@@ -1370880,7 +1372568,7 @@
       "last_updated": "2026-09-01T13:39:21.417993",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "한규정",
@@ -1371102,7 +1372790,7 @@
       "last_updated": "2026-09-01T13:39:21.418097",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "박종찬",
@@ -1371332,7 +1373020,7 @@
       "last_updated": "2026-09-01T13:39:21.418198",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "박태한",
@@ -1378502,6 +1380190,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "지창환",
+          "position": "상무",
+          "regType": "비등기임원",
+          "holdCnt": 2000,
+          "changeCnt": 2000,
+          "date": "2026-12-23"
+        },
+        {
           "name": "박명주",
           "position": "이사",
           "regType": "비등기임원",
@@ -1385166,6 +1386862,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "하만기",
+          "position": "이사",
+          "regType": "등기임원",
+          "holdCnt": 70955,
+          "changeCnt": 371,
+          "date": "2026-12-23"
+        },
         {
           "name": "오현경",
           "position": "이사",
@@ -1392193,6 +1393897,38 @@
       ],
       "insiderTrades": [
         {
+          "name": "이운형",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 0,
+          "changeCnt": -6000,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "조명호",
+          "position": "-",
+          "regType": "-",
+          "holdCnt": 617218,
+          "changeCnt": -17943,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "김세중",
+          "position": "사내이사",
+          "regType": "등기임원",
+          "holdCnt": 28060,
+          "changeCnt": -1500,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "김기수",
+          "position": "이사",
+          "regType": "비등기임원",
+          "holdCnt": 6500,
+          "changeCnt": -500,
+          "date": "2026-12-24"
+        },
+        {
           "name": "정재옥",
           "position": "부사장",
           "regType": "비등기임원",
@@ -1395045,6 +1396781,14 @@
           "name": "장주환",
           "position": "상무",
           "regType": "비등기임원",
+          "holdCnt": 115000,
+          "changeCnt": -80000,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "장주환",
+          "position": "상무",
+          "regType": "비등기임원",
           "holdCnt": 195000,
           "changeCnt": 0,
           "date": "2026-11-16"
@@ -1397109,6 +1398853,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이상호",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 6386,
+          "changeCnt": 6386,
+          "date": "2026-12-22"
+        },
         {
           "name": "박인래",
           "position": "대표이사",
@@ -1402700,6 +1404452,22 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "이용진",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 2405240,
+          "changeCnt": 6255,
+          "date": "2026-12-23"
+        },
+        {
+          "name": "이용진",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 2398985,
+          "changeCnt": 5261,
+          "date": "2026-12-21"
+        },
         {
           "name": "이용진",
           "position": "대표이사",
@@ -1409140,6 +1410908,14 @@
           "name": "이현철",
           "position": "대표이사",
           "regType": "등기임원",
+          "holdCnt": 31885,
+          "changeCnt": 15000,
+          "date": "2026-12-24"
+        },
+        {
+          "name": "이현철",
+          "position": "대표이사",
+          "regType": "등기임원",
           "holdCnt": 16885,
           "changeCnt": 7478,
           "date": "2025-12-26"
@@ -1409568,6 +1411344,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "최종원",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 51142,
+          "changeCnt": 10000,
+          "date": "2026-12-24"
+        },
         {
           "name": "김성현",
           "position": "기타비상무",
@@ -1422767,7 +1424551,7 @@
       "last_updated": "2026-09-01T13:39:21.430635",
       "isCompany": true,
       "isListed": true,
-      "market": "KOSDAQ",
+      "market": "UNKNOWN",
       "executives": [
         {
           "name": "변대규",
@@ -1427970,6 +1429754,14 @@
       ],
       "insiderTrades": [
         {
+          "name": "황동현",
+          "position": "상무이사",
+          "regType": "비등기임원",
+          "holdCnt": 4000,
+          "changeCnt": 2000,
+          "date": "2026-12-21"
+        },
+        {
           "name": "석재현",
           "position": "부사장",
           "regType": "비등기임원",
@@ -1428517,6 +1430309,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "오길영",
+          "position": "부사장",
+          "regType": "비등기임원",
+          "holdCnt": 19349433,
+          "changeCnt": 30996,
+          "date": "2026-12-22"
+        },
         {
           "name": "오길영",
           "position": "부사장",
@@ -1429697,6 +1431497,14 @@
         }
       ],
       "insiderTrades": [
+        {
+          "name": "김주환",
+          "position": "대표이사",
+          "regType": "등기임원",
+          "holdCnt": 1246400,
+          "changeCnt": 1200,
+          "date": "2026-12-21"
+        },
         {
           "name": "김주환",
           "position": "대표이사",
@@ -1450485,7 +1452293,8 @@
       "label": "신현균",
       "isCompany": false,
       "isListed": false,
-      "market": "NONE"
+      "market": "NONE",
+      "position": "-"
     },
     {
       "id": "신윤황",
@@ -1478919,7 +1480728,8 @@
       "label": "문주현",
       "isCompany": false,
       "isListed": false,
-      "market": "NONE"
+      "market": "NONE",
+      "position": "-"
     },
     {
       "id": "문태현",
@@ -1586191,20 +1588001,6 @@
       "market": "NONE"
     },
     {
-      "id": "트루벤글로벌헬스케어사모투자합자회사",
-      "label": "트루벤글로벌헬스케어사모투자합자회사",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
-      "id": "홈플러스해운대점개발사업PFV(2종종류주)",
-      "label": "홈플러스해운대점개발사업PFV(2종종류주)",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "이천사동리도시개발사업SPC",
       "label": "이천사동리도시개발사업SPC",
       "isCompany": true,
@@ -1586219,8 +1588015,22 @@
       "market": "NONE"
     },
     {
+      "id": "트루벤글로벌헬스케어사모투자합자회사",
+      "label": "트루벤글로벌헬스케어사모투자합자회사",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
       "id": "홈플러스해운대점개발사업PFV(1종종류주)",
       "label": "홈플러스해운대점개발사업PFV(1종종류주)",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "홈플러스해운대점개발사업PFV(2종종류주)",
+      "label": "홈플러스해운대점개발사업PFV(2종종류주)",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1586485,13 +1588295,6 @@
       "market": "NONE"
     },
     {
-      "id": "맥쿼리코리아오퍼튜니티즈사모투자전문회사제3호",
-      "label": "맥쿼리코리아오퍼튜니티즈사모투자전문회사제3호",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "올릭스3CPS",
       "label": "올릭스3CPS",
       "isCompany": true,
@@ -1586508,6 +1588311,13 @@
     {
       "id": "센트럴허브PFV(우선주)",
       "label": "센트럴허브PFV(우선주)",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "맥쿼리코리아오퍼튜니티즈사모투자전문회사제3호",
+      "label": "맥쿼리코리아오퍼튜니티즈사모투자전문회사제3호",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1587304,20 +1589114,6 @@
       "market": "NONE"
     },
     {
-      "id": "스마일게이트베트남카이로스1호사모투자합자회사",
-      "label": "스마일게이트베트남카이로스1호사모투자합자회사",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
-      "id": "대신-스카이워크신기술투자조합",
-      "label": "대신-스카이워크신기술투자조합",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "에스지2022사모투자합자회사",
       "label": "에스지2022사모투자합자회사",
       "isCompany": true,
@@ -1587332,8 +1589128,22 @@
       "market": "NONE"
     },
     {
+      "id": "스마일게이트베트남카이로스1호사모투자합자회사",
+      "label": "스마일게이트베트남카이로스1호사모투자합자회사",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
       "id": "덴티스트리홀딩스2023사모투자합자회사",
       "label": "덴티스트리홀딩스2023사모투자합자회사",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "대신-스카이워크신기술투자조합",
+      "label": "대신-스카이워크신기술투자조합",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1587780,20 +1589590,6 @@
       "market": "NONE"
     },
     {
-      "id": "레이크브릿지-삼성증권성장기업1호신기술사업투자조합",
-      "label": "레이크브릿지-삼성증권성장기업1호신기술사업투자조합",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
-      "id": "케이앤티-키움첨단소재제2호신기술사업투자조합",
-      "label": "케이앤티-키움첨단소재제2호신기술사업투자조합",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "포휴먼라이프웰빙1호사모투자합자회사",
       "label": "포휴먼라이프웰빙1호사모투자합자회사",
       "isCompany": true,
@@ -1587803,6 +1589599,20 @@
     {
       "id": "글랜우드크레딧공동투자제일호사모투자합자회사",
       "label": "글랜우드크레딧공동투자제일호사모투자합자회사",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "레이크브릿지-삼성증권성장기업1호신기술사업투자조합",
+      "label": "레이크브릿지-삼성증권성장기업1호신기술사업투자조합",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "케이앤티-키움첨단소재제2호신기술사업투자조합",
+      "label": "케이앤티-키움첨단소재제2호신기술사업투자조합",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1625916,20 +1627726,6 @@
       "market": "NONE"
     },
     {
-      "id": "우리-신영Growth-Cap\n제1호사모투자합자회사",
-      "label": "우리-신영Growth-Cap\n제1호사모투자합자회사",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
-      "id": "에이벤처스W유니콘투자조합",
-      "label": "에이벤처스W유니콘투자조합",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "경기-퀀텀&코리아오메가\nFollow-on슈퍼맨투자조합",
       "label": "경기-퀀텀&코리아오메가\nFollow-on슈퍼맨투자조합",
       "isCompany": true,
@@ -1625953,6 +1627749,20 @@
     {
       "id": "코리아오메가-레드우드\n글로벌헬스케어투자조합",
       "label": "코리아오메가-레드우드\n글로벌헬스케어투자조합",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "우리-신영Growth-Cap\n제1호사모투자합자회사",
+      "label": "우리-신영Growth-Cap\n제1호사모투자합자회사",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "에이벤처스W유니콘투자조합",
+      "label": "에이벤처스W유니콘투자조합",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1652453,6 +1654263,13 @@
       "market": "NONE"
     },
     {
+      "id": "PinetreeSecuritiesCorporation",
+      "label": "PinetreeSecuritiesCorporation",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
       "id": "의식주컴퍼니상환전환우선주",
       "label": "㈜의식주컴퍼니상환전환우선주",
       "isCompany": true,
@@ -1652511,6 +1654328,13 @@
     {
       "id": "에이모상환전환우선주",
       "label": "(주)에이모상환전환우선주",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "PTCiptadanaSekuritasAsia",
+      "label": "PTCiptadanaSekuritasAsia",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1652637,20 +1654461,6 @@
     {
       "id": "PTCiptadanaAssetManagement",
       "label": "PTCiptadanaAssetManagement",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
-      "id": "PinetreeSecuritiesCorporation",
-      "label": "PinetreeSecuritiesCorporation",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
-      "id": "PTCiptadanaSekuritasAsia",
-      "label": "PTCiptadanaSekuritasAsia",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1653020,13 +1654830,6 @@
       "market": "NONE"
     },
     {
-      "id": "대영엔지니어링보통주",
-      "label": "대영엔지니어링(주)보통주",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "의식주컴퍼니보통주",
       "label": "㈜의식주컴퍼니보통주",
       "isCompany": true,
@@ -1653036,6 +1654839,13 @@
     {
       "id": "아이디어허브보통주",
       "label": "아이디어허브(주)보통주",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "대영엔지니어링보통주",
+      "label": "대영엔지니어링(주)보통주",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1653230,13 +1655040,6 @@
       "market": "NONE"
     },
     {
-      "id": "얼머스소부장혁신기업투자조합6호",
-      "label": "얼머스소부장혁신기업투자조합6호",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "씨앤코어타임한국투자신기술투자조합(지엠텍)",
       "label": "씨앤코어타임한국투자신기술투자조합(지엠텍)",
       "isCompany": true,
@@ -1653246,6 +1655049,13 @@
     {
       "id": "아이디지에너지사모투자합자회사(두산모빌리티이노베이션)",
       "label": "아이디지에너지사모투자합자회사(두산모빌리티이노베이션)",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "얼머스소부장혁신기업투자조합6호",
+      "label": "얼머스소부장혁신기업투자조합6호",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1657108,13 +1658918,6 @@
       "market": "NONE"
     },
     {
-      "id": "빌리지베이비",
-      "label": "주식회사빌리지베이비",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "더라피스",
       "label": "주식회사더라피스",
       "isCompany": true,
@@ -1657131,6 +1658934,13 @@
     {
       "id": "루트에너지",
       "label": "주식회사루트에너지",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "빌리지베이비",
+      "label": "주식회사빌리지베이비",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1657332,13 +1659142,6 @@
       "market": "NONE"
     },
     {
-      "id": "ICGSENIORDEBTPARTNERSFUND",
-      "label": "ICGSENIORDEBTPARTNERSFUND",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "GOLDPOINTMEZZANINEPARTNERSIV",
       "label": "GOLDPOINTMEZZANINEPARTNERSIV",
       "isCompany": true,
@@ -1657355,6 +1659158,13 @@
     {
       "id": "HARBOURVESTGLOBALFUND",
       "label": "HARBOURVESTGLOBALFUND",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "ICGSENIORDEBTPARTNERSFUND",
+      "label": "ICGSENIORDEBTPARTNERSFUND",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1717574,15 +1719384,15 @@
       "market": "NONE"
     },
     {
-      "id": "인빅터스비엔케이이에스지제1호\n사모투자합자회사",
-      "label": "인빅터스비엔케이이에스지제1호\n사모투자합자회사",
+      "id": "그린코리아바이아웃1호\n사모투자합자회사",
+      "label": "그린코리아바이아웃1호\n사모투자합자회사",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
     },
     {
-      "id": "그린코리아바이아웃1호\n사모투자합자회사",
-      "label": "그린코리아바이아웃1호\n사모투자합자회사",
+      "id": "인빅터스비엔케이이에스지제1호\n사모투자합자회사",
+      "label": "인빅터스비엔케이이에스지제1호\n사모투자합자회사",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1718008,15 +1719818,15 @@
       "market": "NONE"
     },
     {
-      "id": "옐로씨티앤케이리퍼비시\n사모투자합자회사",
-      "label": "옐로씨티앤케이리퍼비시\n사모투자합자회사",
+      "id": "케이프제일호우주항공\n신기술사업투자조합",
+      "label": "케이프제일호우주항공\n신기술사업투자조합",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
     },
     {
-      "id": "케이프제일호우주항공\n신기술사업투자조합",
-      "label": "케이프제일호우주항공\n신기술사업투자조합",
+      "id": "옐로씨티앤케이리퍼비시\n사모투자합자회사",
+      "label": "옐로씨티앤케이리퍼비시\n사모투자합자회사",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1718064,13 +1719874,6 @@
       "market": "NONE"
     },
     {
-      "id": "디씨피리스본사모투자합자회사\n(그래비티리스타트2호PEF)",
-      "label": "디씨피리스본사모투자합자회사\n(그래비티리스타트2호PEF)",
-      "isCompany": true,
-      "isListed": false,
-      "market": "NONE"
-    },
-    {
       "id": "교보-에이치스퀘어UTG\n사모투자합자회사",
       "label": "교보-에이치스퀘어UTG\n사모투자합자회사",
       "isCompany": true,
@@ -1718080,6 +1719883,13 @@
     {
       "id": "티앤케이컴패니언사모투자합자회사",
       "label": "티앤케이컴패니언사모투자합자회사",
+      "isCompany": true,
+      "isListed": false,
+      "market": "NONE"
+    },
+    {
+      "id": "디씨피리스본사모투자합자회사\n(그래비티리스타트2호PEF)",
+      "label": "디씨피리스본사모투자합자회사\n(그래비티리스타트2호PEF)",
       "isCompany": true,
       "isListed": false,
       "market": "NONE"
@@ -1855671,22 +1857481,6 @@
     },
     {
       "source": "00120182",
-      "target": "트루벤글로벌헬스케어사모투자합자회사",
-      "value": 39.41,
-      "shares_count": 2000000000,
-      "label": "[일반투자] 39.41%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
-      "target": "홈플러스해운대점개발사업PFV(2종종류주)",
-      "value": 20.0,
-      "shares_count": 500000,
-      "label": "[단순투자] 20.0%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
       "target": "이천사동리도시개발사업SPC",
       "value": 8.33,
       "shares_count": 5000,
@@ -1855703,7 +1857497,23 @@
     },
     {
       "source": "00120182",
+      "target": "트루벤글로벌헬스케어사모투자합자회사",
+      "value": 39.41,
+      "shares_count": 2000000000,
+      "label": "[일반투자] 39.41%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
       "target": "홈플러스해운대점개발사업PFV(1종종류주)",
+      "value": 20.0,
+      "shares_count": 500000,
+      "label": "[단순투자] 20.0%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
+      "target": "홈플러스해운대점개발사업PFV(2종종류주)",
       "value": 20.0,
       "shares_count": 500000,
       "label": "[단순투자] 20.0%",
@@ -1856015,14 +1857825,6 @@
     },
     {
       "source": "00120182",
-      "target": "맥쿼리코리아오퍼튜니티즈사모투자전문회사제3호",
-      "value": 1.34,
-      "shares_count": 346000,
-      "label": "[단순투자] 1.34%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
       "target": "올릭스3CPS",
       "value": 0.39,
       "shares_count": 86000,
@@ -1856043,6 +1857845,14 @@
       "value": 5.0,
       "shares_count": 50000,
       "label": "[단순투자] 5.0%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
+      "target": "맥쿼리코리아오퍼튜니티즈사모투자전문회사제3호",
+      "value": 1.34,
+      "shares_count": 346000,
+      "label": "[단순투자] 1.34%",
       "isSubsidiary": true
     },
     {
@@ -1856999,22 +1858809,6 @@
     },
     {
       "source": "00120182",
-      "target": "스마일게이트베트남카이로스1호사모투자합자회사",
-      "value": 20.0,
-      "shares_count": 2000000000,
-      "label": "[일반투자] 20.0%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
-      "target": "대신-스카이워크신기술투자조합",
-      "value": 5.71,
-      "shares_count": 1565714000,
-      "label": "[단순투자] 5.71%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
       "target": "에스지2022사모투자합자회사",
       "value": 3.73,
       "shares_count": 5756840000,
@@ -1857031,10 +1858825,26 @@
     },
     {
       "source": "00120182",
+      "target": "스마일게이트베트남카이로스1호사모투자합자회사",
+      "value": 20.0,
+      "shares_count": 2000000000,
+      "label": "[일반투자] 20.0%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
       "target": "덴티스트리홀딩스2023사모투자합자회사",
       "value": 12.89,
       "shares_count": 18025790000,
       "label": "[단순투자] 12.89%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
+      "target": "대신-스카이워크신기술투자조합",
+      "value": 5.71,
+      "shares_count": 1565714000,
+      "label": "[단순투자] 5.71%",
       "isSubsidiary": true
     },
     {
@@ -1857567,22 +1859377,6 @@
     },
     {
       "source": "00120182",
-      "target": "레이크브릿지-삼성증권성장기업1호신기술사업투자조합",
-      "value": 33.28,
-      "shares_count": 2000000000,
-      "label": "[일반투자] 33.28%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
-      "target": "케이앤티-키움첨단소재제2호신기술사업투자조합",
-      "value": 10.24,
-      "shares_count": 2000000000,
-      "label": "[단순투자] 10.24%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00120182",
       "target": "포휴먼라이프웰빙1호사모투자합자회사",
       "value": 12.99,
       "shares_count": 1600000000,
@@ -1857595,6 +1859389,22 @@
       "value": 14.49,
       "shares_count": 3000000000,
       "label": "[단순투자] 14.49%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
+      "target": "레이크브릿지-삼성증권성장기업1호신기술사업투자조합",
+      "value": 33.28,
+      "shares_count": 2000000000,
+      "label": "[일반투자] 33.28%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00120182",
+      "target": "케이앤티-키움첨단소재제2호신기술사업투자조합",
+      "value": 10.24,
+      "shares_count": 2000000000,
+      "label": "[단순투자] 10.24%",
       "isSubsidiary": true
     },
     {
@@ -1908479,22 +1910289,6 @@
     },
     {
       "source": "00136721",
-      "target": "우리-신영Growth-Cap\n제1호사모투자합자회사",
-      "value": 6.1,
-      "shares_count": 5110429448,
-      "label": "[일반투자] 6.1%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00136721",
-      "target": "에이벤처스W유니콘투자조합",
-      "value": 4.1,
-      "shares_count": 882945736,
-      "label": "[단순투자] 4.1%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00136721",
       "target": "경기-퀀텀&코리아오메가\nFollow-on슈퍼맨투자조합",
       "value": 6.3,
       "shares_count": 852000000,
@@ -1908531,6 +1910325,22 @@
       "value": 5.0,
       "shares_count": 949996459,
       "label": "[단순투자] 5.0%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00136721",
+      "target": "우리-신영Growth-Cap\n제1호사모투자합자회사",
+      "value": 6.1,
+      "shares_count": 5110429448,
+      "label": "[일반투자] 6.1%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00136721",
+      "target": "에이벤처스W유니콘투자조합",
+      "value": 4.1,
+      "shares_count": 882945736,
+      "label": "[단순투자] 4.1%",
       "isSubsidiary": true
     },
     {
@@ -1944591,6 +1946401,14 @@
     },
     {
       "source": "00148610",
+      "target": "PinetreeSecuritiesCorporation",
+      "value": 99.99,
+      "shares_count": 100872616,
+      "label": "[경영참여] 99.99%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00148610",
       "target": "의식주컴퍼니상환전환우선주",
       "value": 0.26,
       "shares_count": 840,
@@ -1944659,6 +1946477,14 @@
       "value": 0.54,
       "shares_count": 52050,
       "label": "[단순투자] 0.54%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00148610",
+      "target": "PTCiptadanaSekuritasAsia",
+      "value": 80.0,
+      "shares_count": 280000000,
+      "label": "[경영참여] 80.0%",
       "isSubsidiary": true
     },
     {
@@ -1944818,22 +1946644,6 @@
       "target": "PTCiptadanaAssetManagement",
       "value": 80.0,
       "shares_count": 40000000,
-      "label": "[경영참여] 80.0%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00148610",
-      "target": "PinetreeSecuritiesCorporation",
-      "value": 99.99,
-      "shares_count": 100872616,
-      "label": "[경영참여] 99.99%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00148610",
-      "target": "PTCiptadanaSekuritasAsia",
-      "value": 80.0,
-      "shares_count": 280000000,
       "label": "[경영참여] 80.0%",
       "isSubsidiary": true
     },
@@ -1945319,14 +1947129,6 @@
     },
     {
       "source": "00148610",
-      "target": "대영엔지니어링보통주",
-      "value": 2.6,
-      "shares_count": 100000,
-      "label": "[단순투자] 2.6%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00148610",
       "target": "의식주컴퍼니보통주",
       "value": 0.03,
       "shares_count": 113,
@@ -1945339,6 +1947141,14 @@
       "value": 1.0,
       "shares_count": 139000,
       "label": "[단순투자] 1.0%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00148610",
+      "target": "대영엔지니어링보통주",
+      "value": 2.6,
+      "shares_count": 100000,
+      "label": "[단순투자] 2.6%",
       "isSubsidiary": true
     },
     {
@@ -1945591,14 +1947401,6 @@
     },
     {
       "source": "00148610",
-      "target": "얼머스소부장혁신기업투자조합6호",
-      "value": 18.35,
-      "shares_count": 700000000,
-      "label": "[단순투자] 18.35%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00148610",
       "target": "하이-노앤신기술투자조합제1호",
       "value": 19.74,
       "shares_count": 1500000000,
@@ -1945619,6 +1947421,14 @@
       "value": 15.38,
       "shares_count": 2000000000,
       "label": "[단순투자] 15.38%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00148610",
+      "target": "얼머스소부장혁신기업투자조합6호",
+      "value": 18.35,
+      "shares_count": 700000000,
+      "label": "[단순투자] 18.35%",
       "isSubsidiary": true
     },
     {
@@ -1951895,14 +1953705,6 @@
     },
     {
       "source": "00164973",
-      "target": "빌리지베이비",
-      "value": 2.3,
-      "shares_count": 10614,
-      "label": "[ 일반투자 ] 2.3%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00164973",
       "target": "더라피스",
       "value": 6.8,
       "shares_count": 8455,
@@ -1951922,6 +1953724,14 @@
       "target": "루트에너지",
       "value": 2.3,
       "shares_count": 3750,
+      "label": "[ 일반투자 ] 2.3%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00164973",
+      "target": "빌리지베이비",
+      "value": 2.3,
+      "shares_count": 10614,
       "label": "[ 일반투자 ] 2.3%",
       "isSubsidiary": true
     },
@@ -1952183,14 +1953993,6 @@
     },
     {
       "source": "00164973",
-      "target": "ICGSENIORDEBTPARTNERSFUND",
-      "value": 3.0,
-      "shares_count": 0,
-      "label": "[ 단순투자 ] 3.0%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00164973",
       "target": "GOLDPOINTMEZZANINEPARTNERSIV",
       "value": 2.4,
       "shares_count": 0,
@@ -1952211,6 +1954013,14 @@
       "value": 1.0,
       "shares_count": 0,
       "label": "[ 단순투자 ] 1.0%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00164973",
+      "target": "ICGSENIORDEBTPARTNERSFUND",
+      "value": 3.0,
+      "shares_count": 0,
+      "label": "[ 단순투자 ] 3.0%",
       "isSubsidiary": true
     },
     {
@@ -2036183,26 +2037993,18 @@
     },
     {
       "source": "00149594",
-      "target": "이앤에프아이콘제이호\n사모투자합자회사",
-      "value": 3.5,
-      "shares_count": 7000000,
-      "label": "[단순투자] 3.5%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00149594",
-      "target": "인빅터스비엔케이이에스지제1호\n사모투자합자회사",
-      "value": 16.5,
-      "shares_count": 2000000000,
-      "label": "[단순투자] 16.5%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00149594",
       "target": "아이젠2024제일호사모투자합자회사",
       "value": 6.4,
       "shares_count": 3000000000,
       "label": "[단순투자] 6.4%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00149594",
+      "target": "이앤에프아이콘제이호\n사모투자합자회사",
+      "value": 3.5,
+      "shares_count": 7000000,
+      "label": "[단순투자] 3.5%",
       "isSubsidiary": true
     },
     {
@@ -2036219,6 +2038021,14 @@
       "value": 1.9,
       "shares_count": 1813584000,
       "label": "[단순투자] 1.9%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00149594",
+      "target": "인빅터스비엔케이이에스지제1호\n사모투자합자회사",
+      "value": 16.5,
+      "shares_count": 2000000000,
+      "label": "[단순투자] 16.5%",
       "isSubsidiary": true
     },
     {
@@ -2036879,14 +2038689,6 @@
     },
     {
       "source": "00149594",
-      "target": "옐로씨티앤케이리퍼비시\n사모투자합자회사",
-      "value": 10.26,
-      "shares_count": 2000000000,
-      "label": "[단순투자] 10.26%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00149594",
       "target": "비엔더블유리차지사모투자합자회사",
       "value": 23.47,
       "shares_count": 5000000000,
@@ -2036907,6 +2038709,14 @@
       "value": 11.11,
       "shares_count": 411824940,
       "label": "[단순투자] 11.11%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00149594",
+      "target": "옐로씨티앤케이리퍼비시\n사모투자합자회사",
+      "value": 10.26,
+      "shares_count": 2000000000,
+      "label": "[단순투자] 10.26%",
       "isSubsidiary": true
     },
     {
@@ -2036967,14 +2038777,6 @@
     },
     {
       "source": "00149594",
-      "target": "디씨피리스본사모투자합자회사\n(그래비티리스타트2호PEF)",
-      "value": 18.98,
-      "shares_count": 0,
-      "label": "[단순투자] 18.98%",
-      "isSubsidiary": true
-    },
-    {
-      "source": "00149594",
       "target": "교보-에이치스퀘어UTG\n사모투자합자회사",
       "value": 16.13,
       "shares_count": 1000000000,
@@ -2036995,6 +2038797,14 @@
       "value": 11.63,
       "shares_count": 1000000000,
       "label": "[단순투자] 11.63%",
+      "isSubsidiary": true
+    },
+    {
+      "source": "00149594",
+      "target": "디씨피리스본사모투자합자회사\n(그래비티리스타트2호PEF)",
+      "value": 18.98,
+      "shares_count": 0,
+      "label": "[단순투자] 18.98%",
       "isSubsidiary": true
     },
     {
@@ -2041638,5 +2043448,5 @@
       "isSubsidiary": true
     }
   ],
-  "updated_at": "2026-12-20T22:08:16.951104"
+  "updated_at": "2026-12-27T22:45:30.446548"
 }
